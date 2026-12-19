@@ -1,0 +1,13 @@
+feature_set,n_features,n_samples,class,silhouette
+all_numeric,20,5001,ALL,-0.03989180742833945
+all_numeric,20,5001,Optimal,-0.01768482698406423
+all_numeric,20,5001,Dry_Stress,-0.06706272128956788
+all_numeric,20,5001,Adverse,-0.15868025002324565
+all_numeric,20,5001,High_Humidity,0.16541169270617997
+all_numeric,20,5001,Heat_Stress,0.1733533787656932
+three_rule_variables,3,5001,ALL,0.023183528436221502
+three_rule_variables,3,5001,Optimal,0.09015199686461543
+three_rule_variables,3,5001,Dry_Stress,0.05562130725928009
+three_rule_variables,3,5001,Adverse,-0.3817583241598486
+three_rule_variables,3,5001,High_Humidity,0.521004406553066
+three_rule_variables,3,5001,Heat_Stress,0.4729367358381055
