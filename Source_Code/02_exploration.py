@@ -7,7 +7,7 @@ Writes : Data/Exploratory_data.csv      (schema from All_files_CSV.pdf)
          Data/feature_separability.csv  (Fisher discriminant ratio per variable)
          Data/class_silhouette.csv      (silhouette per class)
          Data/pca_explained_variance.csv
-         Results/Figures/*.png          (histograms, boxplots, barplots, correlation heatmap, PCA, t-SNE, UMAP)
+         Results/Figures/*.png          (histograms, boxplots, barplots, correlation heatmap, PCA, t-SNE)
 
 These are global descriptive results. They are NOT used to fit any transformation or to select features.
 """

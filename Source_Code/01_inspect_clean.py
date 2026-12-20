@@ -160,9 +160,10 @@ decisions = [
     ("sensor_node_id, field_zone, latitude, longitude", "moved to data_metadata.csv, not used as predictors by default",
      "Audit / spatial metadata. Using sensor identity as a feature is a separate decision from validating on unseen sensors.",
      "see spatial_diagnostics.csv and spatial_group_decision.md", "fixed"),
-    ("soil_moisture_pct, relative_humidity_pct, air_temperature_c", "kept for now, pending instructor decision",
-     "The target seems to be defined by thresholds on these three real measurements, which the audit rule on derived "
-     "targets may cover. Removing them would leave little signal. The shared dataset is not changed until the instructor decides.",
+    ("soil_moisture_pct, relative_humidity_pct, air_temperature_c", "kept in data_clean.csv; evaluated in TWO experiments (full vs leakage-controlled)",
+     "The target seems to be defined by thresholds on these three real measurements (potential target leakage). "
+     "Instructor decision: evaluate both versions with the same CV and metrics, report the performance drop without "
+     "treating it as a failure, and keep the three irrigation columns excluded from both experiments.",
      f"threshold rule ({rule_text}) reproduces the target for {rule_acc:.4%} of rows ({rule_errors} mismatches out of {len(df)})",
      "fixed"),
     ("battery_level_pct, signal_strength_dbm, sensor_status", "kept as predictors",
@@ -195,6 +196,10 @@ manifest = {
     "metadata_columns": METADATA_COLS,
     "dropped_columns_leakage": LEAKAGE_COLS,
     "variables_under_review": REVIEW_COLS,
+    "feature_sets": {
+        "full": predictors,
+        "leakage_controlled": [c for c in predictors if c not in REVIEW_COLS],
+    },
     "target_rule_accuracy": round(rule_acc, 6),
     "random_seed": SEED,
     "script": f"01_inspect_clean.py v{SCRIPT_VERSION}",
