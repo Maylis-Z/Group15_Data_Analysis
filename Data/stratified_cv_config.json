@@ -1,0 +1,20 @@
+{
+ "step6": {
+  "n_splits": 10,
+  "n_repeats": 3,
+  "seeds": [
+   42,
+   43,
+   44
+  ]
+ },
+ "step11": {
+  "n_splits": 5,
+  "n_repeats": 1,
+  "seeds": [
+   42
+  ]
+ },
+ "target": "environmental_condition",
+ "dataset_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2"
+}

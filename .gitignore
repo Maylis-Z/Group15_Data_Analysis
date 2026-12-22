@@ -1,3 +1,6 @@
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+
+Results/Tables/fold_predictions.csv
+Results/Tables/parts/

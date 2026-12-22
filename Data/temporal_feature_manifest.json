@@ -1,0 +1,34 @@
+{
+  "source_columns": [
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_moisture_pct",
+    "soil_temperature_c",
+    "solar_radiation_w_m2",
+    "wind_speed_m_s",
+    "rainfall_mm"
+  ],
+  "grouping": "sensor_node_id",
+  "direction": "past only",
+  "formulas": {
+    "hour_sin": "sin(2*pi*hour/24)",
+    "hour_cos": "cos(2*pi*hour/24)",
+    "lag1": "previous reading of the same sensor",
+    "lag2": "two readings earlier, same sensor",
+    "roll3": "mean of the 3 previous readings, same sensor"
+  },
+  "boundary_handling": "rows without history are NaN; median imputation fitted on training rows of each fold",
+  "availability": "all past sensor measurements (never labels) are available at prediction time, across fold boundaries",
+  "note": "a sensor reports about every 15 h, so lag1 is not 30 minutes",
+  "excluded_in_leakage_controlled": [
+    "air_temperature_c_lag1",
+    "air_temperature_c_lag2",
+    "air_temperature_c_roll3",
+    "relative_humidity_pct_lag1",
+    "relative_humidity_pct_lag2",
+    "relative_humidity_pct_roll3",
+    "soil_moisture_pct_lag1",
+    "soil_moisture_pct_lag2",
+    "soil_moisture_pct_roll3"
+  ]
+}

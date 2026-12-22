@@ -1,0 +1,21 @@
+check,passed
+partitions disjoint,True
+stratified10x3 repeat 1: each dev row validated once,True
+stratified10x3 repeat 2: each dev row validated once,True
+stratified10x3 repeat 3: each dev row validated once,True
+stratified5 repeat 1: each dev row validated once,True
+temporal fold 1: order and gap,True
+temporal fold 2: order and gap,True
+temporal fold 3: order and gap,True
+temporal fold 4: order and gap,True
+temporal fold 5: order and gap,True
+group_sensor fold 1: groups disjoint,True
+group_sensor fold 2: groups disjoint,True
+group_sensor fold 3: groups disjoint,True
+group_sensor fold 4: groups disjoint,True
+group_sensor fold 5: groups disjoint,True
+group_zone fold 1: groups disjoint,True
+group_zone fold 2: groups disjoint,True
+group_zone fold 3: groups disjoint,True
+group_zone fold 4: groups disjoint,True
+group_zone fold 5: groups disjoint,True

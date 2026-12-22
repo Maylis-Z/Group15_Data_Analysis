@@ -1,0 +1,7 @@
+{
+ "n_splits": 5,
+ "gap": 48,
+ "timestamp_column": "timestamp",
+ "ordering": "ascending timestamp, expanding window",
+ "dataset_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2"
+}

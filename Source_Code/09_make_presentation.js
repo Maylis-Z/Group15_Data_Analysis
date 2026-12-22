@@ -1,0 +1,15 @@
+const P=require('pptxgenjs');const p=new P();p.layout='LAYOUT_16x9';
+const slide=(title,bul,img,iw,ih)=>{const s=p.addSlide();s.addText(title,{x:.5,y:.25,w:9,h:.7,fontSize:26,bold:true,color:'1F4E3D',isTextBox:true,margin:0});
+ const w=img?3.6:9;if(bul)s.addText(bul.map((t,i)=>({text:t,options:{bullet:true,breakLine:i<bul.length-1,paraSpaceAfter:10}})),{x:.5,y:1.15,w,h:4.1,fontSize:img?14:18,valign:'top',isTextBox:true,margin:0});
+ if(img){const bw=bul?5.1:9,bx=bul?4.4:.5,k=Math.min(bw/iw,4.2/ih);s.addImage({path:'Results/Figures/'+img,x:bx+(bw-iw*k)/2,y:1.1,w:iw*k,h:ih*k});}return s;};
+const sz=JSON.parse(process.argv[2]);const f=n=>[n,...sz[n]];
+slide('Precision agriculture: classifying environmental conditions',['Group 15, Part 1: exploration, cleaning and cross-validation','15,000 readings, 30-minute step, 30 sensors, 5 zones','5 imbalanced classes']);
+slide('Data and cleaning',['No missing values or duplicates','Irrigation columns removed (leakage)','Threshold rule on 3 variables nearly reproduces the target','Two feature sets: full and leakage_controlled'],...f('class_distribution.png'));
+slide('Temporal analysis',['Regular time axis, no gaps','Daily cycle for temperature, humidity, radiation','No visible strong monthly drift','No useful lead-lag beyond the same instant'],...f('seasonality_mesure.png'));
+slide('Spatial diagnosis',['Every sensor appears in all 5 zones','Coordinates are not stable per sensor','Group CV tests unseen IDs or zone labels, not new locations']);
+slide('Validation design',['Final test: latest 15%, untouched, after a 24 h gap','Stratified 5-fold (10 x 3 split files also saved)','TimeSeriesSplit 5 folds, gap 48','GroupKFold 5 folds by sensor and by zone','All preprocessing fitted inside each training fold']);
+slide('Experiments',['Logistic Regression, KNN, Random Forest, LightGBM','One change at a time: scaling, clipping, imputation, temporal features','No hyperparameter tuning in Part 1','Main metrics: macro-F1 and balanced accuracy']);
+slide('Results by configuration',null,...f('cv_results_comparison.png'));
+slide('Confusions of the best models',null,...f('confusion_matrix.png'));
+slide('Conclusions',['Full set: macro-F1 about 0.99, reflecting the labelling rule','Leakage-controlled: about 0.47 to 0.48; Dry_Stress hardest','Scaling matters for Logistic Regression and KNN','Temporal validation is the reference for later observations','Next (Part 2): tuning, test evaluation, ablation, statistics, explainability']);
+p.writeFile({fileName:'Presentation/Group15_Presentation.pptx'});
