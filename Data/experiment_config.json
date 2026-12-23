@@ -8,83 +8,42 @@
   "Optimal"
  ],
  "models": {
-  "LogReg": "LogisticRegression(class_weight='balanced', max_iter=1000)",
-  "KNN": "KNeighborsClassifier(n_neighbors=15)",
-  "RandomForest": "RandomForestClassifier(class_weight='balanced', n_jobs=-1, random_state=42)",
-  "LightGBM": "LGBMClassifier(class_weight='balanced', random_state=42, verbose=-1)"
+  "DecisionTree": "DecisionTreeClassifier(random_state=42)",
+  "RandomForest": "RandomForestClassifier(n_jobs=-1, random_state=42)"
  },
  "configs": {
-  "LogReg": {
+  "DecisionTree": {
    "C1_basic": {
     "scaler": null,
+    "class_weight": null,
     "clip_1_99": false,
     "engineered_features": false,
     "imputer": "median"
    },
-   "C3_standard": {
-    "scaler": "StandardScaler",
-    "clip_1_99": false,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C3_robust": {
-    "scaler": "RobustScaler",
+   "C1_balanced_weights": {
+    "scaler": null,
+    "class_weight": "balanced",
     "clip_1_99": false,
     "engineered_features": false,
     "imputer": "median"
    },
    "C4_clip": {
-    "scaler": "StandardScaler",
-    "clip_1_99": true,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C5_features": {
-    "scaler": "StandardScaler",
-    "clip_1_99": false,
-    "engineered_features": true,
-    "imputer": "median"
-   },
-   "C2_C5_mean_impute": {
-    "scaler": "StandardScaler",
-    "clip_1_99": false,
-    "engineered_features": true,
-    "imputer": "mean"
-   }
-  },
-  "KNN": {
-   "C1_basic": {
     "scaler": null,
-    "clip_1_99": false,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C3_standard": {
-    "scaler": "StandardScaler",
-    "clip_1_99": false,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C3_robust": {
-    "scaler": "RobustScaler",
-    "clip_1_99": false,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C4_clip": {
-    "scaler": "StandardScaler",
+    "class_weight": null,
     "clip_1_99": true,
     "engineered_features": false,
     "imputer": "median"
    },
    "C5_features": {
-    "scaler": "StandardScaler",
+    "scaler": null,
+    "class_weight": null,
     "clip_1_99": false,
     "engineered_features": true,
     "imputer": "median"
    },
    "C2_C5_mean_impute": {
-    "scaler": "StandardScaler",
+    "scaler": null,
+    "class_weight": null,
     "clip_1_99": false,
     "engineered_features": true,
     "imputer": "mean"
@@ -93,50 +52,35 @@
   "RandomForest": {
    "C1_basic": {
     "scaler": null,
+    "class_weight": null,
+    "clip_1_99": false,
+    "engineered_features": false,
+    "imputer": "median"
+   },
+   "C1_balanced_weights": {
+    "scaler": null,
+    "class_weight": "balanced",
     "clip_1_99": false,
     "engineered_features": false,
     "imputer": "median"
    },
    "C4_clip": {
     "scaler": null,
+    "class_weight": null,
     "clip_1_99": true,
     "engineered_features": false,
     "imputer": "median"
    },
    "C5_features": {
     "scaler": null,
+    "class_weight": null,
     "clip_1_99": false,
     "engineered_features": true,
     "imputer": "median"
    },
    "C2_C5_mean_impute": {
     "scaler": null,
-    "clip_1_99": false,
-    "engineered_features": true,
-    "imputer": "mean"
-   }
-  },
-  "LightGBM": {
-   "C1_basic": {
-    "scaler": null,
-    "clip_1_99": false,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C4_clip": {
-    "scaler": null,
-    "clip_1_99": true,
-    "engineered_features": false,
-    "imputer": "median"
-   },
-   "C5_features": {
-    "scaler": null,
-    "clip_1_99": false,
-    "engineered_features": true,
-    "imputer": "median"
-   },
-   "C2_C5_mean_impute": {
-    "scaler": null,
+    "class_weight": null,
     "clip_1_99": false,
     "engineered_features": true,
     "imputer": "mean"

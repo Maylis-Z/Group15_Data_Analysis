@@ -8,14 +8,14 @@ step,variable,measure,value,interpretation
 1,timestamp,irregular_intervals,0,
 1,timestamp,missing_timestamps,0,
 1,timestamp,days_with_fewer_than_48_rows,1,first/last day or sparse periods
-3,air_temperature_c,ADF_pvalue,9.418341551390014e-21,rejects unit root
+3,air_temperature_c,ADF_pvalue,9.418341551389066e-21,rejects unit root
 3,air_temperature_c,ADF_selected_lag,95,
 3,air_temperature_c,KPSS_pvalue,0.1,level stationarity not rejected
 3,air_temperature_c,LjungBox_pvalue_lag1,0.0,autocorrelation present
 3,air_temperature_c,LjungBox_pvalue_lag48,0.0,autocorrelation present
 3,air_temperature_c,LjungBox_pvalue_lag96,0.0,autocorrelation present
-3,air_temperature_c,ACF_lag1,0.8398554700614885,
-3,air_temperature_c,ACF_lag48_24h,0.8496782293812876,
+3,air_temperature_c,ACF_lag1,0.8398554700614882,
+3,air_temperature_c,ACF_lag48_24h,0.8496782293812872,
 3,relative_humidity_pct,ADF_pvalue,2.5376705231490074e-20,rejects unit root
 3,relative_humidity_pct,ADF_selected_lag,95,
 3,relative_humidity_pct,KPSS_pvalue,0.1,level stationarity not rejected
@@ -23,39 +23,39 @@ step,variable,measure,value,interpretation
 3,relative_humidity_pct,LjungBox_pvalue_lag48,0.0,autocorrelation present
 3,relative_humidity_pct,LjungBox_pvalue_lag96,0.0,autocorrelation present
 3,relative_humidity_pct,ACF_lag1,0.6849384742308106,
-3,relative_humidity_pct,ACF_lag48_24h,0.6953951435714468,
+3,relative_humidity_pct,ACF_lag48_24h,0.6953951435714467,
 3,soil_moisture_pct,ADF_pvalue,0.0,rejects unit root
 3,soil_moisture_pct,ADF_selected_lag,0,
 3,soil_moisture_pct,KPSS_pvalue,0.1,level stationarity not rejected
-3,soil_moisture_pct,LjungBox_pvalue_lag1,0.6163308910007735,no evidence of autocorrelation
-3,soil_moisture_pct,LjungBox_pvalue_lag48,0.09779099691155026,no evidence of autocorrelation
-3,soil_moisture_pct,LjungBox_pvalue_lag96,0.2069380712888306,no evidence of autocorrelation
-3,soil_moisture_pct,ACF_lag1,-0.0044455284334034,
-3,soil_moisture_pct,ACF_lag48_24h,0.011124473107174602,
-3,soil_temperature_c,ADF_pvalue,5.227684261192869e-20,rejects unit root
+3,soil_moisture_pct,LjungBox_pvalue_lag1,0.6163308910007748,no evidence of autocorrelation
+3,soil_moisture_pct,LjungBox_pvalue_lag48,0.09779099691155058,no evidence of autocorrelation
+3,soil_moisture_pct,LjungBox_pvalue_lag96,0.20693807128883085,no evidence of autocorrelation
+3,soil_moisture_pct,ACF_lag1,-0.004445528433403388,
+3,soil_moisture_pct,ACF_lag48_24h,0.0111244731071746,
+3,soil_temperature_c,ADF_pvalue,5.227684261192607e-20,rejects unit root
 3,soil_temperature_c,ADF_selected_lag,96,
 3,soil_temperature_c,KPSS_pvalue,0.1,level stationarity not rejected
 3,soil_temperature_c,LjungBox_pvalue_lag1,0.0,autocorrelation present
 3,soil_temperature_c,LjungBox_pvalue_lag48,0.0,autocorrelation present
 3,soil_temperature_c,LjungBox_pvalue_lag96,0.0,autocorrelation present
-3,soil_temperature_c,ACF_lag1,0.7799322314695785,
-3,soil_temperature_c,ACF_lag48_24h,0.7883405377537344,
-3,solar_radiation_w_m2,ADF_pvalue,9.608842742483013e-18,rejects unit root
+3,soil_temperature_c,ACF_lag1,0.7799322314695784,
+3,soil_temperature_c,ACF_lag48_24h,0.7883405377537347,
+3,solar_radiation_w_m2,ADF_pvalue,9.608842742482668e-18,rejects unit root
 3,solar_radiation_w_m2,ADF_selected_lag,96,
 3,solar_radiation_w_m2,KPSS_pvalue,0.1,level stationarity not rejected
 3,solar_radiation_w_m2,LjungBox_pvalue_lag1,0.0,autocorrelation present
 3,solar_radiation_w_m2,LjungBox_pvalue_lag48,0.0,autocorrelation present
 3,solar_radiation_w_m2,LjungBox_pvalue_lag96,0.0,autocorrelation present
-3,solar_radiation_w_m2,ACF_lag1,0.921684241064015,
-3,solar_radiation_w_m2,ACF_lag48_24h,0.9471650832628351,
+3,solar_radiation_w_m2,ACF_lag1,0.921684241064013,
+3,solar_radiation_w_m2,ACF_lag48_24h,0.9471650832628302,
 3,rainfall_mm,ADF_pvalue,0.0,rejects unit root
 3,rainfall_mm,ADF_selected_lag,1,
 3,rainfall_mm,KPSS_pvalue,0.1,level stationarity not rejected
-3,rainfall_mm,LjungBox_pvalue_lag1,0.8997554989076934,no evidence of autocorrelation
-3,rainfall_mm,LjungBox_pvalue_lag48,0.36925162233515796,no evidence of autocorrelation
-3,rainfall_mm,LjungBox_pvalue_lag96,0.4240059162769757,no evidence of autocorrelation
-3,rainfall_mm,ACF_lag1,0.0011175907498109678,
-3,rainfall_mm,ACF_lag48_24h,-0.000370140371300722,
+3,rainfall_mm,LjungBox_pvalue_lag1,0.899755498907684,no evidence of autocorrelation
+3,rainfall_mm,LjungBox_pvalue_lag48,0.369251622335183,no evidence of autocorrelation
+3,rainfall_mm,LjungBox_pvalue_lag96,0.42400591627700457,no evidence of autocorrelation
+3,rainfall_mm,ACF_lag1,0.0011175907498109801,
+3,rainfall_mm,ACF_lag48_24h,-0.00037014037130073135,
 3,air_temperature_c,variance_share_explained_by_hour,0.8527790853174276,
 3,relative_humidity_pct,variance_share_explained_by_hour,0.6952489004149671,
 3,soil_moisture_pct,variance_share_explained_by_hour,0.001692241198269528,

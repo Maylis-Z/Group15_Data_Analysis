@@ -1,176 +1,176 @@
 x,y,lag_steps,lag_hours,correlation,selected,direction,interpretation
-solar_radiation_w_m2,air_temperature_c,-12,-6.0,0.003970585282017308,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-11,-5.5,0.10882850890209216,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-10,-5.0,0.2156219330760806,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-9,-4.5,0.31275295055691726,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-8,-4.0,0.4098936422862054,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-7,-3.5,0.4955063533183464,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-6,-3.0,0.5788718233753861,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-5,-2.5,0.6434958800359409,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-4,-2.0,0.7089272606755582,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-3,-1.5,0.7500689644969221,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-2,-1.0,0.790426261662447,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,-1,-0.5,0.8050856899663515,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,0,0.0,0.8190503949108311,True,same time,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,1,0.5,0.8064152591386871,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,2,1.0,0.7916488802684639,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,3,1.5,0.7505718026601569,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,4,2.0,0.7123999202664407,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,5,2.5,0.6461070205750598,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,6,3.0,0.5808289901403056,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,7,3.5,0.49807051879599734,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,8,4.0,0.41262014582586815,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,9,4.5,0.31390444150658403,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,10,5.0,0.2145607277271008,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,11,5.5,0.11029075858168765,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,air_temperature_c,12,6.0,0.0011295399469758772,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-12,-6.0,0.0019230146219445163,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-11,-5.5,0.10736494883586185,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-10,-5.0,0.21232203315141185,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-9,-4.5,0.31007513663542796,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-8,-4.0,0.41016776656537834,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-12,-6.0,0.003970585282017307,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-11,-5.5,0.10882850890209224,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-10,-5.0,0.21562193307608057,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-9,-4.5,0.31275295055691765,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-8,-4.0,0.4098936422862062,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-7,-3.5,0.4955063533183462,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-6,-3.0,0.5788718233753849,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-5,-2.5,0.6434958800359418,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-4,-2.0,0.7089272606755589,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-3,-1.5,0.750068964496921,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-2,-1.0,0.7904262616624468,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,-1,-0.5,0.8050856899663531,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,0,0.0,0.819050394910832,True,same time,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,1,0.5,0.8064152591386854,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,2,1.0,0.7916488802684637,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,3,1.5,0.7505718026601561,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,4,2.0,0.7123999202664402,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,5,2.5,0.6461070205750615,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,6,3.0,0.5808289901403069,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,7,3.5,0.49807051879599823,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,8,4.0,0.4126201458258673,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,9,4.5,0.3139044415065837,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,10,5.0,0.21456072772710041,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,11,5.5,0.11029075858168742,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,air_temperature_c,12,6.0,0.0011295399469758761,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-12,-6.0,0.0019230146219445191,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-11,-5.5,0.10736494883586184,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-10,-5.0,0.21232203315141174,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-9,-4.5,0.3100751366354281,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-8,-4.0,0.41016776656537857,False,FUTURE x (not usable),strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,-7,-3.5,0.4958498481532992,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-6,-3.0,0.579760073200879,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-5,-2.5,0.6502804632410288,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-4,-2.0,0.7111502410212205,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-3,-1.5,0.7511620119211203,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-2,-1.0,0.7938535456180997,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,-1,-0.5,0.8097038926841124,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-6,-3.0,0.5797600732008791,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-5,-2.5,0.650280463241029,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-4,-2.0,0.7111502410212206,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-3,-1.5,0.7511620119211204,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-2,-1.0,0.7938535456180996,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,-1,-0.5,0.809703892684112,False,FUTURE x (not usable),strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,0,0.0,0.9611882135462788,True,same time,strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,1,0.5,0.809026917906968,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,2,1.0,0.7933782346052024,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,3,1.5,0.7491194883705733,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,2,1.0,0.7933782346052025,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,3,1.5,0.7491194883705732,False,past x,strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,4,2.0,0.710322889390746,False,past x,strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,5,2.5,0.6478671305250904,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,6,3.0,0.5784000053880395,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,7,3.5,0.4969709076899473,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,8,4.0,0.4104430994171344,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,9,4.5,0.30687899659534784,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,6,3.0,0.5784000053880392,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,7,3.5,0.4969709076899472,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,8,4.0,0.41044309941713447,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,9,4.5,0.3068789965953477,False,past x,strongest at lag 0 steps
 air_temperature_c,soil_temperature_c,10,5.0,0.2100274060549692,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,11,5.5,0.10495908338374345,False,past x,strongest at lag 0 steps
-air_temperature_c,soil_temperature_c,12,6.0,-0.0017841142554897204,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-12,-6.0,-0.0015779584336388917,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-11,-5.5,-0.0998388730338684,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-10,-5.0,-0.19531111637561754,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-9,-4.5,-0.292512480521064,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-8,-4.0,-0.3806598112305151,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-7,-3.5,-0.4643424624804293,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-6,-3.0,-0.5452403333683958,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-5,-2.5,-0.6044246597612509,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,11,5.5,0.10495908338374349,False,past x,strongest at lag 0 steps
+air_temperature_c,soil_temperature_c,12,6.0,-0.0017841142554897126,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-12,-6.0,-0.001577958433638896,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-11,-5.5,-0.09983887303386839,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-10,-5.0,-0.19531111637561768,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-9,-4.5,-0.29251248052106416,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-8,-4.0,-0.38065981123051507,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-7,-3.5,-0.46434246248042926,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-6,-3.0,-0.5452403333683962,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-5,-2.5,-0.6044246597612508,False,FUTURE x (not usable),strongest at lag 0 steps
 air_temperature_c,relative_humidity_pct,-4,-2.0,-0.66613589281483,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-3,-1.5,-0.7063299548055297,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-2,-1.0,-0.7399109339919022,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,-1,-0.5,-0.7600550676129069,False,FUTURE x (not usable),strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,0,0.0,-0.7677526198955607,True,same time,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,1,0.5,-0.76119801911067,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,2,1.0,-0.7456501125152735,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-3,-1.5,-0.7063299548055298,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-2,-1.0,-0.7399109339919017,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,-1,-0.5,-0.7600550676129068,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,0,0.0,-0.767752619895561,True,same time,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,1,0.5,-0.7611980191106695,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,2,1.0,-0.7456501125152731,False,past x,strongest at lag 0 steps
 air_temperature_c,relative_humidity_pct,3,1.5,-0.7060017616517174,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,4,2.0,-0.6669096212349371,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,5,2.5,-0.6073959289414617,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,6,3.0,-0.5452606647600688,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,7,3.5,-0.46081306313864673,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,8,4.0,-0.3803526021970783,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,9,4.5,-0.293020882246202,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,10,5.0,-0.1971435444333271,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,4,2.0,-0.6669096212349375,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,5,2.5,-0.6073959289414618,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,6,3.0,-0.5452606647600686,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,7,3.5,-0.4608130631386467,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,8,4.0,-0.38035260219707834,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,9,4.5,-0.29302088224620204,False,past x,strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,10,5.0,-0.19714354443332713,False,past x,strongest at lag 0 steps
 air_temperature_c,relative_humidity_pct,11,5.5,-0.09892405152247595,False,past x,strongest at lag 0 steps
-air_temperature_c,relative_humidity_pct,12,6.0,-0.0016599313832345074,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-12,-6.0,-0.0084987028571553,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-11,-5.5,0.00026654168678929175,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-10,-5.0,0.013696318261288724,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-9,-4.5,-0.0071758148080469895,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-8,-4.0,0.0012235332079825103,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-7,-3.5,0.002788179365866819,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-6,-3.0,-0.003732187023367202,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-5,-2.5,0.002162776598637475,False,FUTURE x (not usable),strongest at lag 0 steps
+air_temperature_c,relative_humidity_pct,12,6.0,-0.0016599313832345035,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-12,-6.0,-0.008498702857155272,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-11,-5.5,0.0002665416867892891,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-10,-5.0,0.013696318261288778,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-9,-4.5,-0.007175814808047,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-8,-4.0,0.001223533207982505,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-7,-3.5,0.0027881793658668217,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-6,-3.0,-0.003732187023367204,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-5,-2.5,0.002162776598637486,False,FUTURE x (not usable),strongest at lag 0 steps
 rainfall_mm,soil_moisture_pct,-4,-2.0,-0.0016102670760051914,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-3,-1.5,-0.009652353032290397,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-3,-1.5,-0.009652353032290388,False,FUTURE x (not usable),strongest at lag 0 steps
 rainfall_mm,soil_moisture_pct,-2,-1.0,-0.013604467704196802,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,-1,-0.5,0.0036006820536089055,False,FUTURE x (not usable),strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,0,0.0,0.16820799816708415,True,same time,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,1,0.5,0.0008637057042440749,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,2,1.0,-0.0060192650219516,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,3,1.5,-0.003143766445167402,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,4,2.0,0.0058880975633629545,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,5,2.5,0.014706792716935185,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,6,3.0,0.011242621709543113,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,7,3.5,0.007391279434324462,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,8,4.0,-0.004154515596110757,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,9,4.5,0.0008221601130140449,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,10,5.0,-0.0036597484139355685,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,11,5.5,-0.01567454441450609,False,past x,strongest at lag 0 steps
-rainfall_mm,soil_moisture_pct,12,6.0,-0.012395916116888755,False,past x,strongest at lag 0 steps
-rainfall_mm,relative_humidity_pct,-12,-6.0,-0.0025814377155180803,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-11,-5.5,-0.004891395996314907,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-10,-5.0,0.0032730657244244518,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-9,-4.5,-0.009321648425347105,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-8,-4.0,0.004221528513245679,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-7,-3.5,-0.00664481688946545,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-6,-3.0,0.007494336577923348,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-5,-2.5,0.0019000599306208614,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-4,-2.0,0.005208189562270068,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-3,-1.5,0.006154559202512227,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-2,-1.0,0.004248214588756861,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,-1,-0.5,0.005226080111762931,False,FUTURE x (not usable),weak at every lag
-rainfall_mm,relative_humidity_pct,0,0.0,0.0028908952488913638,False,same time,weak at every lag
-rainfall_mm,relative_humidity_pct,1,0.5,0.01385541440535923,True,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,2,1.0,0.0025541255671020606,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,3,1.5,0.0031936057950965654,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,4,2.0,0.0020360116982672594,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,5,2.5,0.003714635759722681,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,6,3.0,0.00531734412748951,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,7,3.5,0.0075206976824201055,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,8,4.0,0.0070902849516687036,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,9,4.5,-0.0031808691079730305,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,10,5.0,-0.0017778363375116687,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,11,5.5,0.0044999381429570015,False,past x,weak at every lag
-rainfall_mm,relative_humidity_pct,12,6.0,0.003706226697503991,False,past x,weak at every lag
-relative_humidity_pct,leaf_wetness_pct,-12,-6.0,-0.003000522248162681,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-11,-5.5,0.05863604382254365,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-10,-5.0,0.10613186628420505,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-9,-4.5,0.16159227467292606,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-8,-4.0,0.2235738967599791,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-7,-3.5,0.267064615421691,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-6,-3.0,0.31234387387731705,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,-1,-0.5,0.003600682053608919,False,FUTURE x (not usable),strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,0,0.0,0.16820799816708404,True,same time,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,1,0.5,0.0008637057042440737,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,2,1.0,-0.006019265021951606,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,3,1.5,-0.0031437664451674134,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,4,2.0,0.005888097563362962,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,5,2.5,0.01470679271693521,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,6,3.0,0.011242621709543111,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,7,3.5,0.007391279434324476,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,8,4.0,-0.004154515596110746,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,9,4.5,0.0008221601130140433,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,10,5.0,-0.003659748413935571,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,11,5.5,-0.015674544414506088,False,past x,strongest at lag 0 steps
+rainfall_mm,soil_moisture_pct,12,6.0,-0.012395916116888771,False,past x,strongest at lag 0 steps
+rainfall_mm,relative_humidity_pct,-12,-6.0,-0.0025814377155180756,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-11,-5.5,-0.00489139599631492,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-10,-5.0,0.003273065724424457,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-9,-4.5,-0.00932164842534714,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-8,-4.0,0.004221528513245684,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-7,-3.5,-0.006644816889465445,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-6,-3.0,0.007494336577923362,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-5,-2.5,0.001900059930620875,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-4,-2.0,0.005208189562270055,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-3,-1.5,0.006154559202512214,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-2,-1.0,0.0042482145887568585,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,-1,-0.5,0.005226080111762939,False,FUTURE x (not usable),weak at every lag
+rainfall_mm,relative_humidity_pct,0,0.0,0.002890895248891362,False,same time,weak at every lag
+rainfall_mm,relative_humidity_pct,1,0.5,0.013855414405359258,True,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,2,1.0,0.0025541255671020593,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,3,1.5,0.003193605795096558,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,4,2.0,0.0020360116982672733,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,5,2.5,0.0037146357597226906,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,6,3.0,0.005317344127489507,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,7,3.5,0.007520697682420109,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,8,4.0,0.007090284951668706,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,9,4.5,-0.0031808691079730288,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,10,5.0,-0.0017778363375116678,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,11,5.5,0.004499938142956994,False,past x,weak at every lag
+rainfall_mm,relative_humidity_pct,12,6.0,0.0037062266975040033,False,past x,weak at every lag
+relative_humidity_pct,leaf_wetness_pct,-12,-6.0,-0.0030005222481626834,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-11,-5.5,0.05863604382254366,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-10,-5.0,0.10613186628420508,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-9,-4.5,0.16159227467292608,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-8,-4.0,0.22357389675997918,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-7,-3.5,0.26706461542169113,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-6,-3.0,0.3123438738773169,False,FUTURE x (not usable),strongest at lag 0 steps
 relative_humidity_pct,leaf_wetness_pct,-5,-2.5,0.35146776645465144,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-4,-2.0,0.38765026139282965,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-3,-1.5,0.4091970613961154,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-2,-1.0,0.42962924087483984,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,-1,-0.5,0.43642822037991025,False,FUTURE x (not usable),strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,0,0.0,0.637684423588567,True,same time,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,1,0.5,0.44487187997929595,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,2,1.0,0.43183558224950125,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,3,1.5,0.4143827091319488,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,4,2.0,0.39095854842805483,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,5,2.5,0.355458858745062,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,6,3.0,0.3233075293562496,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,7,3.5,0.272852886324292,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-4,-2.0,0.38765026139282976,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-3,-1.5,0.4091970613961153,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-2,-1.0,0.4296292408748398,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,-1,-0.5,0.43642822037991036,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,0,0.0,0.6376844235885668,True,same time,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,1,0.5,0.4448718799792961,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,2,1.0,0.43183558224950114,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,3,1.5,0.41438270913194886,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,4,2.0,0.3909585484280547,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,5,2.5,0.3554588587450618,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,6,3.0,0.32330752935624957,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,7,3.5,0.27285288632429205,False,past x,strongest at lag 0 steps
 relative_humidity_pct,leaf_wetness_pct,8,4.0,0.23090785402352018,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,9,4.5,0.16890904545385144,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,10,5.0,0.11404561313372648,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,11,5.5,0.05641434825525141,False,past x,strongest at lag 0 steps
-relative_humidity_pct,leaf_wetness_pct,12,6.0,0.0032296928331133224,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-12,-6.0,-0.09053961683471169,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-11,-5.5,0.023846755504575358,False,FUTURE x (not usable),strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,9,4.5,0.1689090454538515,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,10,5.0,0.11404561313372655,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,11,5.5,0.056414348255251386,False,past x,strongest at lag 0 steps
+relative_humidity_pct,leaf_wetness_pct,12,6.0,0.003229692833113317,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-12,-6.0,-0.09053961683471155,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-11,-5.5,0.023846755504575382,False,FUTURE x (not usable),strongest at lag 0 steps
 solar_radiation_w_m2,evapotranspiration_mm,-10,-5.0,0.13720134398326445,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-9,-4.5,0.2541807152797686,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-8,-4.0,0.370097815750158,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-9,-4.5,0.2541807152797687,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-8,-4.0,0.3700978157501586,False,FUTURE x (not usable),strongest at lag 0 steps
 solar_radiation_w_m2,evapotranspiration_mm,-7,-3.5,0.47990192028490125,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-6,-3.0,0.5889868377349002,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-5,-2.5,0.6790751419931242,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-4,-2.0,0.771198795657207,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-3,-1.5,0.8328108353337584,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-2,-1.0,0.8947517448748973,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,-1,-0.5,0.9183729622456214,False,FUTURE x (not usable),strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,0,0.0,0.973315767646574,True,same time,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,1,0.5,0.9179893376514054,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,2,1.0,0.8956531094510688,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,3,1.5,0.8328423012136293,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,4,2.0,0.7723911192570966,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,5,2.5,0.6799353436414777,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,6,3.0,0.590523488984246,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,7,3.5,0.48090618227496507,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,8,4.0,0.3710857268924685,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,9,4.5,0.2540813775873237,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,10,5.0,0.13702437132778536,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,11,5.5,0.023954996355646813,False,past x,strongest at lag 0 steps
-solar_radiation_w_m2,evapotranspiration_mm,12,6.0,-0.09134124265610769,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-6,-3.0,0.5889868377348987,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-5,-2.5,0.6790751419931256,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-4,-2.0,0.7711987956572072,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-3,-1.5,0.8328108353337578,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-2,-1.0,0.894751744874897,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,-1,-0.5,0.9183729622456231,False,FUTURE x (not usable),strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,0,0.0,0.9733157676465747,True,same time,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,1,0.5,0.9179893376514038,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,2,1.0,0.8956531094510685,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,3,1.5,0.8328423012136288,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,4,2.0,0.772391119257096,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,5,2.5,0.6799353436414793,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,6,3.0,0.5905234889842471,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,7,3.5,0.48090618227496607,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,8,4.0,0.3710857268924674,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,9,4.5,0.25408137758732346,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,10,5.0,0.13702437132778508,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,11,5.5,0.023954996355646765,False,past x,strongest at lag 0 steps
+solar_radiation_w_m2,evapotranspiration_mm,12,6.0,-0.09134124265610778,False,past x,strongest at lag 0 steps
