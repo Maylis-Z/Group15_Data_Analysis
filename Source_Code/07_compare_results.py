@@ -1,4 +1,3 @@
-
 """Step 11.3: aggregated table, comparison plot and confusion matrices."""
 
 import matplotlib
@@ -52,6 +51,21 @@ a["n_folds"] = m.groupby(keys).size()
 a = a.reset_index()
 
 a.to_csv(TABLES / "compare_cv_results.csv", index=False)
+
+
+# 2b. Effect of ONE change at a time: each configuration against its correct reference (same folds)
+REFERENCE = {"C1_balanced_weights": "C1_basic", "C4_clip": "C1_basic",
+             "C5_features": "C1_basic", "C2_C5_mean_impute": "C5_features"}
+idx = ["validation_strategy", "feature_set", "model_name", "repeat_id", "fold_id"]
+wide = m.pivot(index=idx, columns="preprocessing_config", values=["macro_f1", "balanced_accuracy"])
+effects = []
+for cfg, ref in REFERENCE.items():
+    delta = pd.DataFrame({f"delta_{x}": wide[(x, cfg)] - wide[(x, ref)]
+                          for x in ("macro_f1", "balanced_accuracy")})
+    g = delta.groupby(level=idx[:3]).agg(["mean", "std"])
+    g.columns = ["_".join(c) for c in g.columns]
+    effects.append(g.reset_index().assign(configuration=cfg, reference=ref))
+pd.concat(effects).to_csv(TABLES / "preprocessing_effects.csv", index=False)
 
 
 # 3. Select the best configuration using macro-F1

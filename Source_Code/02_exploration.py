@@ -2,7 +2,7 @@
 02_exploration.py  -  Phase 1: descriptive exploration of the cleaned dataset.
 
 Reads  : Data/data_clean.csv, Data/data_metadata.csv
-Writes : Data/Exploratory_data.csv      (schema from All_files_CSV.pdf)
+Writes : Data/Exploratory_Data.csv      (schema from All_files_CSV.pdf)
          Data/class_distribution.csv
          Data/feature_separability.csv  (Fisher discriminant ratio per variable)
          Data/class_silhouette.csv      (silhouette per class)
@@ -129,7 +129,8 @@ cols = ["variable", "family", "type", "n_total", "n_missing", "pct_missing", "n_
         "n_out_iqr", "pct_out_iqr", "n_out_z", "pct_out_z", "n_out_if", "pct_out_if", "n_out_lof", "pct_out_lof",
         "max_abs_corr", "corr_partner", "vif", "modalities", "target_assoc", "target_pval", "notes"]
 eda = pd.DataFrame(rows).reindex(columns=cols)
-eda.to_csv(DATA / "Exploratory_data.csv", index=False)
+(DATA / "Exploratory_data.csv").unlink(missing_ok=True)  # old spelling (Windows ignores case)
+eda.to_csv(DATA / "Exploratory_Data.csv", index=False)
 
 # ------------------------------------------------------------------ class distribution
 counts = y.value_counts()
@@ -187,6 +188,19 @@ sns.heatmap(clean[numeric].corr(method="pearson"), cmap="coolwarm", center=0, ax
 ax.set_title("Pearson correlation matrix")
 fig.savefig(FIGURES / "correlation_heatmap.png", dpi=150, bbox_inches="tight")
 plt.close(fig)
+
+# Spearman (rank) correlation, next to Pearson
+spearman = clean[numeric].corr(method="spearman")
+spearman.to_csv(DATA / "correlations_spearman.csv")
+fig, ax = plt.subplots(figsize=(11, 9))
+sns.heatmap(spearman, cmap="coolwarm", center=0, ax=ax, annot=True, fmt=".1f",
+            annot_kws={"size": 6}, cbar_kws={"shrink": 0.7})
+ax.set_title("Spearman correlation matrix")
+fig.savefig(FIGURES / "correlation_heatmap_spearman.png", dpi=150, bbox_inches="tight")
+plt.close(fig)
+high = [(a, b, round(float(spearman.loc[a, b]), 3)) for i, a in enumerate(numeric)
+        for b in numeric[i + 1:] if abs(spearman.loc[a, b]) > 0.9]
+print(f"Spearman pairs with |rho| > 0.9: {high or 'none'}")
 
 # ------------------------------------------------------------------ class separability and projections
 # Exploratory only: scaling here is for visualisation and is not reused for modelling.
@@ -261,7 +275,7 @@ scatter_plot(pcs, "pca_scatter.png", f"PCA (PC1 + PC2 = {evr[:2].sum() * 100:.1f
 tsne = TSNE(n_components=2, perplexity=30, init="pca", random_state=SEED).fit_transform(Xs.loc[idx_proj])
 scatter_plot(tsne, "tsne_scatter.png", f"t-SNE ({len(idx_proj)} sampled rows)", "t-SNE 1", "t-SNE 2")
 # ------------------------------------------------------------------ summary
-print(f"Exploratory_data.csv : {eda.shape[0]} variables x {eda.shape[1]} columns")
+print(f"Exploratory_Data.csv : {eda.shape[0]} variables x {eda.shape[1]} columns")
 print("\nClass distribution:")
 print(class_dist.to_string(index=False))
 print(f"\nHighly correlated pairs (|r| > 0.9): "

@@ -109,6 +109,50 @@ print(r[(r.step == 3) & r.variable.isin(VARS)].pivot(index="variable", columns="
 print(r[r.measure.str.startswith("monthly")][["variable", "measure", "value"]].to_string(index=False))
 print(ll[ll.selected][["x", "y", "lag_steps", "correlation"]].to_string(index=False))
 
+# ---- Step 4b: lead-lag between sensor variables and the target (one 0/1 indicator per class, pre-test rows)
+classes = sorted(dev[TARGET].unique())
+tl = []
+fig, ax = plt.subplots(len(classes), 1, figsize=(10, 2.3 * len(classes)), sharex=True, squeeze=False)
+for a, c in zip(ax.ravel(), classes):
+    flag = (dev[TARGET] == c).astype(float)
+    for v in VARS:
+        cc = {L: dev[v].shift(L).corr(flag) for L in range(-12, 13)}
+        best = max(cc, key=lambda L: abs(cc[L]))
+        a.plot(list(cc), list(cc.values()), label=v)
+        for L, val in cc.items():
+            tl.append(dict(x=v, y=f"target={c}", lag_steps=L, lag_hours=L / 2, correlation=val,
+                           selected=L == best,
+                           direction="FUTURE x (not usable)" if L < 0 else ("same time" if L == 0 else "past x"),
+                           interpretation=("weak at every lag" if abs(cc[best]) < .1
+                                           else f"strongest at lag {best} steps")))
+    a.axvspan(-12, -.5, alpha=.08, color="red")
+    a.set_title(f"variables -> {c}", fontsize=9)
+ax[0, 0].legend(fontsize=6, ncol=3)
+ax[-1, 0].set_xlabel("lag (30-min steps); negative = future value (not usable)")
+plt.tight_layout(); plt.savefig(FIGURES / "lead_lag_target_plot.png", dpi=120); plt.close()
+tl = pd.DataFrame(tl); tl.to_csv(DATA / "lead_lag_target.csv", index=False)
+print(tl[tl.selected][["x", "y", "lag_steps", "correlation"]].to_string(index=False))
+
+# ---- Decision gate: is temporal validation feasible and needed?
+acf = r[r.measure.isin(["ACF_lag1", "ACF_lag48_24h"])].pivot(index="variable", columns="measure", values="value")
+irregular = int((diff != 30).sum())
+feasible = bool(ts.is_monotonic_increasing and irregular == 0 and not ts.duplicated().any())
+(DATA / "temporal_cv_decision.md").write_text(f"""# Temporal validation decision
+
+## Evidence
+- Chronological order: {ts.is_monotonic_increasing}; irregular intervals: {irregular}; duplicated timestamps: {int(ts.duplicated().sum())}.
+- Time range: {ts.min()} to {ts.max()}.
+- Autocorrelation on the pre-test rows:
+
+{chr(10).join(f"  - {v}: lag 1 = {row.ACF_lag1:.3f}, lag 48 (24 h) = {row.ACF_lag48_24h:.3f}" for v, row in acf.iterrows())}
+
+## Decision
+Temporal cross-validation is **{'feasible' if feasible else 'NOT feasible without fixing the time axis'}**.
+It is used because the intended scenario includes classifying later observations from earlier ones:
+TimeSeriesSplit, 5 folds, expanding window, 48-row gap (24 h).
+The stratified results are kept as a random-validation reference, not as a forecast of future performance.
+""", encoding="utf-8")
+
 # ---- Step 3: variables over time (daily mean and range)
 fig, ax = plt.subplots(len(VARS), 1, figsize=(11, 2.1 * len(VARS)), sharex=True)
 day = df.set_index("timestamp")[VARS].resample("D")

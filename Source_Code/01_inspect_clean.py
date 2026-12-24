@@ -211,6 +211,25 @@ manifest = {
 with open(DATA / "dataset_manifest.json", "w", encoding="utf-8") as f:
     json.dump(manifest, f, indent=2, ensure_ascii=False)
 
+# ------------------------------------------------------------------ 8b. dataset audit (source, license, units)
+SOURCE_URL = "https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset"
+LICENSE = "CC0: Public Domain"
+UNITS = {"_c": "degrees Celsius", "_pct": "%", "_w_m2": "W/m2", "_lux": "lux", "_m_s": "m/s", "_mm": "mm",
+         "_ppm": "ppm", "_hpa": "hPa", "_ds_m": "dS/m", "_mg_kg": "mg/kg", "_deg": "degrees",
+         "_dbm": "dBm", "_l_min": "L/min", "_l": "L"}
+
+
+def unit_of(col):
+    for suffix in sorted(UNITS, key=len, reverse=True):
+        if col.endswith(suffix):
+            return UNITS[suffix]
+    return "no unit / not stated in column name"
+
+
+pd.DataFrame([dict(column=c, unit=unit_of(c), unit_basis="inferred from column name",
+                   n_missing=int(df[c].isna().sum()), source=SOURCE_URL, license=LICENSE)
+              for c in raw_columns]).to_csv(DATA / "dataset_audit.csv", index=False)
+
 # ------------------------------------------------------------------ 9. summary
 print(f"\nTimestamps: sorted={is_sorted}, 30-min steps={share_30min:.4f}, duplicates={n_dup_ts}")
 print(f"Duplicated rows: {n_full_dup} | Invalid values: {invalid_total}")

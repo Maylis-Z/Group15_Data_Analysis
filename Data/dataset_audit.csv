@@ -1,0 +1,33 @@
+column,unit,unit_basis,n_missing,source,license
+timestamp,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+sensor_node_id,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+field_zone,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+latitude,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+longitude,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+crop_type,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+growth_stage,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+air_temperature_c,degrees Celsius,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+relative_humidity_pct,%,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+soil_temperature_c,degrees Celsius,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+soil_moisture_pct,%,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+soil_ph,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+soil_ec_ds_m,dS/m,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+nitrogen_mg_kg,mg/kg,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+phosphorus_mg_kg,mg/kg,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+potassium_mg_kg,mg/kg,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+atmospheric_pressure_hpa,hPa,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+solar_radiation_w_m2,W/m2,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+light_intensity_lux,lux,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+wind_speed_m_s,m/s,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+wind_direction_deg,degrees,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+rainfall_mm,mm,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+leaf_wetness_pct,%,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+co2_ppm,ppm,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+evapotranspiration_mm,mm,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+irrigation_status,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+irrigation_amount_l,L,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+water_flow_rate_l_min,L/min,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+battery_level_pct,%,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+signal_strength_dbm,dBm,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+sensor_status,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
+environmental_condition,no unit / not stated in column name,inferred from column name,0,https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset,CC0: Public Domain
